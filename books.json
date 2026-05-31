@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "The Art of Artificial Intelligence",
+    "author": "Dr. Marcus Chen",
+    "category": "Technology",
+    "isbn": "9780134685991",
+    "description": "Deep dive into modern AI techniques.",
+    "totalCopies": 5,
+    "availableCopies": 3,
+    "coverUrl": "https://picsum.photos/id/0/300/400",
+    "popularity": 92,
+    "avgRating": 4.5
+  },
+  {
+    "id": 2,
+    "title": "Quantum Horizons",
+    "author": "Prof. Elena Vasquez",
+    "category": "Science",
+    "isbn": "9780262134729",
+    "description": "Exploring quantum physics.",
+    "totalCopies": 3,
+    "availableCopies": 2,
+    "coverUrl": "https://picsum.photos/id/1/300/400",
+    "popularity": 78,
+    "avgRating": 4.2
+  },
+  {
+    "id": 3,
+    "title": "Midnight in the Library",
+    "author": "Isabelle Moreau",
+    "category": "Fiction",
+    "isbn": "9780140283297",
+    "description": "A magical tale set in a secret library.",
+    "totalCopies": 8,
+    "availableCopies": 5,
+    "coverUrl": "https://picsum.photos/id/20/300/400",
+    "popularity": 88,
+    "avgRating": 4.7
+  }
+]

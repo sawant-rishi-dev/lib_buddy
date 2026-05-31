@@ -1,0 +1,113 @@
+1. Pure HTML/JS (No installation – easiest)
+What you need: Any web browser (Chrome, Edge, Firefox, Safari)
+
+Steps:
+
+Copy the entire HTML code from the final answer into a new file.
+
+Name it index.html.
+
+Double‑click the file – it opens in your browser.
+
+Log in with any email/password (or use demo accounts).
+
+✅ All data saves automatically in your browser (no server needed).
+
+2. Python + AI Generator (manage_books.py)
+What you need:
+
+Python 3.8+ installed
+
+OpenRouter API key (free from openrouter.ai/keys)
+
+Steps:
+
+Save the Python script as manage_books.py.
+
+Open a terminal/command prompt in that folder.
+
+Run:
+python manage_books.py
+
+Follow the menu:
+
+Option 1 – list books
+
+Option 2 – add a book manually
+
+Option 3 – generate a book using AI (you’ll enter your API key once)
+
+Option 4 – edit a book
+
+Option 5 – delete a book
+
+Option 6 – save and exit
+
+To see the books in a web interface:
+
+Save the HTML file (from the final answer) in the same folder.
+
+Start a local web server:
+python -m http.server 8000
+
+Open your browser to http://localhost:8000
+
+The HTML will read books.json automatically.
+
+3. Java Single‑File Server (All‑in‑one)
+What you need: Java 17 or newer installed
+
+Steps:
+
+Save the LibraryServer.java file (from the final answer) on your computer.
+
+Open a terminal/command prompt in that folder.
+
+Compile:
+javac LibraryServer.java
+
+Run:
+java LibraryServer
+
+You’ll see: Server started at http://localhost:8080
+
+Open your browser to http://localhost:8080
+
+Log in with:
+
+Admin: admin@lib.com / admin123
+
+Librarian: lib@lib.com / lib123
+
+Member: member@lib.com / member123
+
+✅ All data is stored in a file‑based H2 database (librarydb.mv.db). It survives server restarts.
+
+4. Java Spring Boot (Full REST API)
+What you need:
+
+Java 17
+
+Maven
+
+MySQL or H2 (H2 works out‑of‑the‑box)
+
+Steps:
+
+Create a new Spring Boot project with the dependencies: Web, JPA, H2 (or MySQL).
+
+Copy the code from the Java answer into the correct packages (controller, entity, repository, service).
+
+Run mvn spring-boot:run or run the main class in your IDE.
+
+The API runs on http://localhost:8080.
+
+To test the API, use Postman or integrate with the HTML frontend (replace the API_URL in the HTML to point to your backend).
+
+Quick Summary Table
+Version	How to start	Data storage
+HTML only	Double‑click index.html	Browser localStorage
+Python + AI	python manage_books.py	books.json file
+Java single‑file	java LibraryServer	H2 database file
+Spring Boot	mvn spring-boot:run	H2/MySQL/PostgreSQL
+
